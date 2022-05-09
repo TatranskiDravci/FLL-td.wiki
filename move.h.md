@@ -30,7 +30,7 @@ void moveTimed(base b, int speed, double duration, pid *ctl, int direction, int 
    - `double duration` - movement duration in seconds
    - `pid *ctl` - a pointer to a `pid` object
    - `int direction` - `FWD` for forwards movement, `BWD` for backwards movement
-   - `int fn_type` - see **[Function types](https://github.com/TatranskiDravci/FLL-td/wiki/move.h#function-types)**
+   - `int fn_type` - see **[Function types](https://github.com/TatranskiDravci/FLL-td/wiki/move.h#function-types-fn_type)**
 
 ```c
 void moveColor(base b, int speed, color cs, double value, double delta, pid *ctl, int direction, int fn_type);
@@ -44,7 +44,7 @@ void moveColor(base b, int speed, color cs, double value, double delta, pid *ctl
    - `double delta` - an allowed difference between sensor reading and `value` in %
    - `pid *ctl` - a pointer to a `pid` object
    - `int direction` - `FWD` for forwards movement, `BWD` for backwards movement
-   - `int fn_type` - see **[Function types](https://github.com/TatranskiDravci/FLL-td/wiki/move.h#function-types)**
+   - `int fn_type` - see **[Function types](https://github.com/TatranskiDravci/FLL-td/wiki/move.h#function-types-fn_type)**
 
 
 ```c
@@ -61,7 +61,7 @@ void moveLine(base b, int speed, color cs_f, color cs_s, double value, double de
    - `int course` - the final orientation of the robot
    - `int lf_mod` - see **[Function types](https://github.com/TatranskiDravci/FLL-td/wiki/move.h#function-types)**
    - `int direction` - `FWD` for forwards movement, `BWD` for backwards movement
-   - `int fn_type` - see **[Function types](https://github.com/TatranskiDravci/FLL-td/wiki/move.h#function-types)**
+   - `int fn_type` - see **[Function types](https://github.com/TatranskiDravci/FLL-td/wiki/move.h#function-types-fn_type)**
 
 ```c
 void rotate(base b, int target, int speed);
