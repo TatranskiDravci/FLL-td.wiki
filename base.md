@@ -10,7 +10,7 @@ typedef struct Base
 }
 base;
 ```
-consisting of left and right motors (`lomtor` and `rmotor` respectively), and a gyroscopic sensor (`gyro`) fields. These are all defined in `src/drivers/`.
+consisting of left and right motors (`lmotor` and `rmotor` respectively), and a gyroscopic sensor (`gyro`) fields. These are all defined in `src/drivers/`.
 
 ## Constructor
 The constructor for base is defined as
