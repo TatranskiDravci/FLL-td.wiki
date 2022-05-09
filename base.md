@@ -29,3 +29,45 @@ the corresponding `base` would be constructed as
 base foo;
 foo = baseNew('A', 'D', '1');
 ```
+
+# Functions
+## Dependent on `base`
+```c
+void baseResetGyro(base b);
+```
+ - resets the gyroscope, defined on `base b`
+ - Parameters:
+   - `base b` - base object
+
+```c
+void baseRunTank(base b, int lspeed, int rspeed);
+```
+ - sets individual speeds of the motors, defined on `base b`
+ - Parameters:
+   - `base b` - base object
+   - `int lspeed` - left motor speed
+   - `int rspeed` - right motor speed
+
+```c
+void baseRunSteering(base b, double speed, double x, int direction);
+```
+ - compound control of motor speeds using steering parameter
+ - Parameters:
+   - `base b` - base object
+   - `double speed` - maximum motor speed
+   - `double x` - steering parameter, modifies the motor speed ration
+   - `int direction` - `FWD` for forwards movement, `BWD` for backwards movement (FWD and BWD are defined in `move.h`. When using only `base.h`, `1` and `-1` respectively can be used instead)
+
+```c
+void baseStop(base b);
+```
+ - stops motors, defined on `base b`
+ - Parameters:
+   - `base b` - base object
+
+## Independent of `base`
+```c
+double timeSeconds(void);
+```
+ - measures time in seconds with a nanosecond precision
+ - Parameters: N/A
