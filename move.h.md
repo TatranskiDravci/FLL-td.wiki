@@ -59,7 +59,7 @@ void moveLine(base b, int speed, color cs_f, color cs_s, double value, double de
    - `double value` - a grey scale value in % (~0% - black, ~100% - white)
    - `double delta` - an allowed difference between sensor reading and `value` in %
    - `int course` - the final orientation of the robot
-   - `int lf_mod` - see **[Function types](https://github.com/TatranskiDravci/FLL-td/wiki/move.h#function-types)**
+   - `int lf_mod` - see **[Function types](https://github.com/TatranskiDravci/FLL-td/wiki/move.h#line-following-modifiers-lf_mod)**
    - `int direction` - `FWD` for forwards movement, `BWD` for backwards movement
    - `int fn_type` - see **[Function types](https://github.com/TatranskiDravci/FLL-td/wiki/move.h#function-types-fn_type)**
 
