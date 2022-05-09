@@ -1,0 +1,1 @@
+Contains functions for normalized black & white color sensing.
