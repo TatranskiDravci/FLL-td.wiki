@@ -13,7 +13,7 @@ base;
 consisting of left and right motors (`lomtor` and `rmotor` respectively), and a gyroscopic sensor (`gyro`) fields. These are all defined in `src/drivers/`.
 
 ## Constructor
-The constructor for base is defined as
+The constructor for base is defined using
 ```c
 base baseNew(char lport, char rport, char gyroport);
 ```
