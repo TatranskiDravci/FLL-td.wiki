@@ -30,12 +30,12 @@ Note, the default color profile (defined by `k` and `l` fields), where `k = 1.0`
 foo.k = 2.33;
 foo.l = 1.23;
 ```
-or by using `colorProfileCalib`
+or by using `colorProfileCalib`,
 ```c
 ...
 colorProfileCalib(&foo, "path/to/some/profile_k", "path/to/some/profile_l");
 ```
- or `colorProfileLoad`
+ or `colorProfileLoad`,
 ```c
 ...
 colorProfileLoad(&foo, "path/to/some/profile_k", "path/to/some/profile_l");
