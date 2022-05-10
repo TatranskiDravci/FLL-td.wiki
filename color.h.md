@@ -74,7 +74,7 @@ normalized reading = k * ( reading + l )
 ```
 The `k` and `l` parameters are derived from the raw readings of black and white color values and are calculated as
 ```
-k = 1 / (white - black)
+k = 100 / (white - black)
 ```
 and
 ```
