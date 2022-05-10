@@ -19,7 +19,7 @@ color colorNew(char sport);
 ```
 where `sport` is the port of the designated color sensor in a character format.
 
-If, for example, a color sensor is connected to a port 2, the corresponding `color` would be constructed using
+If, for example, a color sensor is connected to the port 2, the corresponding `color` would be constructed using
 ```c
 color foo;
 foo = colorNew('2');
