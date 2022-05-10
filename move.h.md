@@ -28,7 +28,7 @@ void moveTimed(base b, int speed, double duration, pid *ctl, int direction, int 
    - `base b` - base object
    - `int speed` - maximum speed
    - `double duration` - movement duration in seconds
-   - `pid *ctl` - a pointer to a `pid` object
+   - `pid *ctl` - a pointer to a `pid` object (if PID object is named `foo`, use `&foo` as parameter)
    - `int direction` - `FWD` for forwards movement, `BWD` for backwards movement
    - `int fn_type` - see **[Function types](https://github.com/TatranskiDravci/FLL-td/wiki/move.h#function-types-fn_type)**
 
@@ -42,10 +42,9 @@ void moveColor(base b, int speed, color cs, double value, double delta, pid *ctl
    - `color cs` - color sensor object
    - `double value` - a grey scale value in % (~0% - black, ~100% - white)
    - `double delta` - an allowed difference between sensor reading and `value` in %
-   - `pid *ctl` - a pointer to a `pid` object
+   - `pid *ctl` - a pointer to a `pid` object (if PID object is named `foo`, use `&foo` as parameter)
    - `int direction` - `FWD` for forwards movement, `BWD` for backwards movement
    - `int fn_type` - see **[Function types](https://github.com/TatranskiDravci/FLL-td/wiki/move.h#function-types-fn_type)**
-
 
 ```c
 void moveLine(base b, int speed, color cs_f, color cs_s, double value, double delta, int course, int lf_mod, int direction, int fn_type);
