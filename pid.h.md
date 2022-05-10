@@ -1,4 +1,4 @@
-Contains the structure, necessary for storage of PID coefficients and for transfer of PID-related values. `pid.h` does not provide any function for calculating PID output, doing so is left up to the user in a hope for more efficient integration in the functions requiring it.
+Contains the structure, necessary for storage of PID coefficients and for transfer of PID-related values. `pid.h` does not provide a function for calculating PID output, doing so is left up to the user in a hope for more efficient integration in the functions requiring it.
 
 # `pid` type
 The struct type for PID is defined as
