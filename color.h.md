@@ -48,6 +48,7 @@ double colorRead(color cs);
  - reads normalized grey scale color value from color sensor in %
  - Parameters:
    - `color cs` - color sensor object
+ - Returns: normal grey scale reading from sensor in %
 
 ```c
 void colorProfileCalib(color *cs, char *profile_k, char *profile_l);
