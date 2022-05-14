@@ -13,7 +13,7 @@ void moduleAsyncDrive(shifter s, int target, int id);
 ```c
 void moduleAwaitDrive(shifter s);
 ```
- - pauses thread until module finishes its action
+ - pauses thread from executing following calls until module finishes its action
  - Parameters:
    - `shifter s` - shifter object
 
