@@ -30,3 +30,14 @@ runX: runX.c sensor.c motor.c shifter.c base.c module.c move.c pid.c
 	$(CC) $^ -o build/runX
 ```
 To clean `build/` directory, use `make clean`.
+## Include
+To include all higher-level functions and types, use
+```c
+#include "base/base.h"
+#include "base/move.h"
+#include "base/pid.h"
+#include "base/color.h"
+#include "shifter/shifter.h"
+#include "shifter/module.h"
+```
+if the directories `base/` and `shifter/` are in the same folder as the main file.
