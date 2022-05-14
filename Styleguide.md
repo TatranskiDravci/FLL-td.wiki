@@ -15,7 +15,7 @@ switch (comething) ...;
 Two styles are used for blocks of code (enclosed by the curly braces `{}`). For if-else clauses and loops with only one call within, single-line style is used, (for the if-else clauses) usually with the matching calls indented in such way, that they start at the same column
 ```c
 if (something)           call(...);
-else if (something else) call(...);
+else if (something_else) call(...);
 else                     call(...);
 ```
 In this case, the parameters should, if possible, be also aligned by the column. This isn't necessarily the case for loops or if-else clauses with different calls
