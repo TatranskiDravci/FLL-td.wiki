@@ -141,7 +141,7 @@ bar fooGetBar(foo f, ...);
 ```
 taking some `foo` (or a pointer to some `foo`) as its first parameter.
 ## Structs and types
-Ideally, the struct and type names be single words. If such is not possibl, the struct name should always be expressed in a `PascalCase`, having the first character in its name capitalized. The corresponding type name should be then expressed as a `camelCase` of the struct name (to comply with function naming scheme).
+Ideally, the struct and type names be single words. If such is not possible, the struct name should always be expressed in a `PascalCase`, having the first character in its name capitalized. The corresponding type name should be then expressed as a `camelCase` of the struct name (to comply with the function naming scheme).
 
 Suppose a foo bar structure is to be defined. With the given conventions, it would be defined as such
 ```c
